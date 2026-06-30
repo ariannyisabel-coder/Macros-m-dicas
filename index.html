@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MACROS DE REALIZAR RCP</title>
+
+<style>
+body{
+    background:#f4f4f4;
+    font-family:Arial, sans-serif;
+    padding:40px;
+}
+
+h1{
+    text-align:center;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#dceeff;
+}
+
+#mensaje{
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<h1>SERVICIOS MÉDICOS DE LYNWOOD</h1>
+
+<button onclick="copiar('/flobby PREPARANDO VEHÍCULO MEDICO.')">
+🚑 Preparando vehículo
+</button>
+
+<button onclick="copiar('/do CÁMARA DE CUERPO ENCENDIDA.')">
+🚨 Camara encendida
+</button>
+
+<button onclick="copiar('/do ENCENDER SIRENAS [LLAMADA DE EMERGENCIAS EN CURSO].')">
+📍 Activar sirenas
+</button>
+
+<button onclick="copiar('/flobby EN RUTA A LA LLAMADA DE EMERGENCIAS.')">
+🚑 En camino 
+</button>
+
+<button onclick="copiar('/flobby EN LOCALIZACIÓN DE LA EMERGENCIA.')">
+🚨 llegada a la escena
+</button>
+
+<button onclick="copiar('/me EMERGENCIA MÉDICA DE LYNWOOD HA LLEGADO, MANTENGA LA CALMA.')">
+📍 En escena
+</button>
+
+<button onclick="copiar('/me POR FAVOR DESPEJE LA ZONA PERSONA HERIDA.')">
+🚑 Despejar 
+</button>
+
+<button onclick="copiar('/do INCIAR ACCESO A SIGNOS VITALES DEL PACIENTE.')">
+🚨 Signos vitales
+</button>
+
+<button onclick="copiar('/do APLICAR BOTIQUÍN DE PRIMEROS AUXILIOS AL PACIENTE.')">
+📍 Primeros auxilios
+</button>
+
+<button onclick="copiar('/do ADMINISTRAR MEDICAMENTOS AL PACIENTE.')">
+🚑 Administrar medicina
+</button>
+
+<button onclick="copiar('/flobby [CODIGO VERDE] TODAS LAS LLAMADAS DE EMERGENCIAS HAN SIDO RESUELTAS.')">
+🚨 Finalizar 
+</button>
+
+<button onclick="copiar('/me LOS MEDICOS NO TE AYUDARAN DURANTE UNA BALACERA O ZONA DE RIESGO PARA EL PERSONAL MEDICO.')">
+📍 Negativo administrar medicamento
+</button>
+
+<p id="mensaje"></p>
+
+<script>
+function copiar(texto){
+    navigator.clipboard.writeText(texto);
+    document.getElementById("mensaje").innerText="✅ Macro copiada";
+    setTimeout(()=>{
+        document.getElementById("mensaje").innerText="";
+    },1500);
+}
+</script>
+
+</body>
+</html>
